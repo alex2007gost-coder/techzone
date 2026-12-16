@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет | TechZone</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="page">
+    <!-- шапка -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo header__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+        <!-- бургер для телефона и планшета -->
+        <input class="header__toggle" type="checkbox" id="menu-toggle" aria-label="Меню">
+        <label class="header__burger" for="menu-toggle">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </label>
+        <nav class="header__nav nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html#search">Поиск</a></li>
+            <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог товаров</a></li>
+            <li class="nav__item nav__item_type_cabinet"><a class="button nav__button" href="profile.html">Личный кабинет</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page__main">
+      <section class="section">
+        <div class="container">
+          <h1 class="page-title">Личный кабинет</h1>
+          <div class="profile__grid">
+            <section class="profile__block" aria-labelledby="user-title">
+              <h2 class="profile__block-title" id="user-title">Данные пользователя</h2>
+              <dl class="profile__data">
+                <dt class="profile__data-name">E-mail</dt>
+                <dd class="profile__data-value">a.morozova@mail.ru</dd>
+                <dt class="profile__data-name">Фамилия</dt>
+                <dd class="profile__data-value">Морозова</dd>
+                <dt class="profile__data-name">Имя</dt>
+                <dd class="profile__data-value">Анна</dd>
+                <dt class="profile__data-name">Дата рождения</dt>
+                <dd class="profile__data-value">14.03.1998</dd>
+                <dt class="profile__data-name">Номер телефона</dt>
+                <dd class="profile__data-value">+7 914 523-18-07</dd>
+              </dl>
+            </section>
+            <section class="profile__block profile__block_type_history" aria-labelledby="history-title">
+              <h2 class="profile__block-title" id="history-title">История покупок</h2>
+              <table class="history">
+                <thead>
+                  <tr>
+                    <th class="history__cell history__cell_type_head" scope="col">Дата покупки</th>
+                    <th class="history__cell history__cell_type_head" scope="col">Устройство</th>
+                    <th class="history__cell history__cell_type_head history__cell_type_price" scope="col">Стоимость</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="history__cell"><time datetime="2026-11-18">18.11.2026</time></td>
+                    <td class="history__cell">Наушники Sony WH-CH510</td>
+                    <td class="history__cell history__cell_type_price">4 990 ₽</td>
+                  </tr>
+                  <tr>
+                    <td class="history__cell"><time datetime="2026-09-02">02.09.2026</time></td>
+                    <td class="history__cell">Смарт-часы Samsung Galaxy Watch6 Classic</td>
+                    <td class="history__cell history__cell_type_price">24 990 ₽</td>
+                  </tr>
+                  <tr>
+                    <td class="history__cell"><time datetime="2026-06-27">27.06.2026</time></td>
+                    <td class="history__cell">Яндекс Станция Мини</td>
+                    <td class="history__cell history__cell_type_price">6 990 ₽</td>
+                  </tr>
+                  <tr>
+                    <td class="history__cell"><time datetime="2026-03-11">11.03.2026</time></td>
+                    <td class="history__cell">Ноутбук Huawei MateBook D 16</td>
+                    <td class="history__cell history__cell_type_price">64 990 ₽</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="profile__block" aria-labelledby="settings-title">
+              <h2 class="profile__block-title" id="settings-title">Настройки профиля</h2>
+              <button class="button" type="button">Сменить пароль</button>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__contacts">
+            <a class="logo footer__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+            <a class="footer__phone" href="tel:88009995599">8-800-999-55-99</a>
+            <a class="footer__mail" href="mailto:tech@zone.ru">tech@zone.ru</a>
+          </div>
+          <div class="footer__column">
+            <h2 class="footer__title">Информация</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#">Клиентам</a></li>
+              <li><a class="footer__link" href="#">Партнерам</a></li>
+              <li><a class="footer__link" href="#">О нас</a></li>
+              <li><a class="footer__link" href="#">Контакты</a></li>
+            </ul>
+          </div>
+          <nav class="footer__column" aria-label="Навигация по сайту">
+            <h2 class="footer__title">Навигация по сайту</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="index.html">Главная</a></li>
+              <li><a class="footer__link" href="register.html">Регистрация</a></li>
+              <li><a class="footer__link" href="login.html">Авторизация</a></li>
+              <li><a class="footer__link" href="profile.html">Личный кабинет</a></li>
+              <li><a class="footer__link" href="index.html#search">Поиск</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer__copy">© 2026 TechZone</p>
+      </div>
+    </footer>
+  </body>
+</html>

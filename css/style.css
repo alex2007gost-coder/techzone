@@ -394,6 +394,14 @@ img {
   letter-spacing: -0.01em;
 }
 
+.page-title {
+  margin: 0 0 28px;
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
 /* слайдер "Хиты продаж" работает на radio-кнопках */
 .hits {
   padding-top: 24px;
@@ -855,6 +863,66 @@ img {
   gap: 12px;
 }
 
+/* личный кабинет */
+.profile__grid {
+  display: grid;
+  gap: 16px;
+}
+
+.profile__block {
+  padding: 22px 20px;
+  border-radius: 20px;
+  background: var(--c-surface);
+}
+
+.profile__block-title {
+  margin: 0 0 18px;
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.profile__data {
+  margin: 0;
+}
+
+.profile__data-name {
+  color: var(--c-muted);
+  font-size: 14px;
+}
+
+.profile__data-value {
+  margin: 0 0 12px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+/* таблица истории покупок */
+.history {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.history__cell {
+  padding: 12px 8px 12px 0;
+  border-top: 1px solid var(--c-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.history__cell_type_head {
+  border-top: none;
+  color: var(--c-muted);
+  font-weight: 500;
+}
+
+.history__cell_type_price {
+  padding-right: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
 /* ---------- планшет ---------- */
 @media (min-width: 768px) {
   .container {
@@ -880,6 +948,10 @@ img {
   .section__title {
     margin-bottom: 32px;
     font-size: 32px;
+  }
+
+  .page-title {
+    font-size: 36px;
   }
 
   /* 1. в слайде картинка и описание стоят рядом */
@@ -972,6 +1044,24 @@ img {
   .form__actions .button {
     flex: 1;
   }
+
+  .profile__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .profile__block {
+    padding: 28px;
+  }
+
+  .profile__block_type_history {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .history {
+    font-size: 16px;
+  }
 }
 
 /* ---------- десктоп ---------- */
@@ -1034,6 +1124,11 @@ img {
   .section__title {
     margin-bottom: 40px;
     font-size: 44px;
+  }
+
+  .page-title {
+    margin-bottom: 40px;
+    font-size: 48px;
   }
 
   .hits {
@@ -1127,6 +1222,16 @@ img {
 
   .footer__phone {
     font-size: 26px;
+  }
+
+  .profile__grid {
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+  }
+
+  .profile__block_type_history {
+    grid-column: 2;
+    grid-row: 1 / span 2;
   }
 }
 
