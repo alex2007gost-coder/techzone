@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог | TechZone</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="page">
+    <!-- шапка -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo header__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+        <!-- бургер для телефона и планшета -->
+        <input class="header__toggle" type="checkbox" id="menu-toggle" aria-label="Меню">
+        <label class="header__burger" for="menu-toggle">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </label>
+        <nav class="header__nav nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html#search">Поиск</a></li>
+            <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог товаров</a></li>
+            <li class="nav__item nav__item_type_cabinet"><a class="button nav__button" href="profile.html">Личный кабинет</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page__main">
+      <section class="section">
+        <div class="container">
+          <h1 class="page-title">Каталог</h1>
+          <div class="catalog__layout">
+            <!-- на телефоне и планшете фильтр открывается кнопкой -->
+            <input class="catalog__filter-toggle" type="checkbox" id="filter-toggle">
+            <label class="button button_view_outline catalog__filter-button" for="filter-toggle">
+              <svg class="catalog__filter-icon" viewBox="0 0 18 18" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 4h14M5 9h8M8 14h2"/></svg>
+              Фильтр
+            </label>
+            <div class="catalog__filter">
+              <form class="filter" action="catalog.html" method="get">
+                <fieldset class="filter__group">
+                  <legend class="filter__title">Категории</legend>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Смартфоны">
+                      Смартфоны
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Ноутбуки">
+                      Ноутбуки
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Планшеты">
+                      Планшеты
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Часы">
+                      Часы
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Наушники">
+                      Наушники
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Умные колонки">
+                      Умные колонки
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Камеры">
+                      Камеры
+                    </label>
+                    <label class="filter__option">
+                      <input class="filter__checkbox" type="checkbox" name="category" value="Аксессуары">
+                      Аксессуары
+                    </label>
+                </fieldset>
+                <button class="button button_width_full" type="submit">Показать</button>
+              </form>
+            </div>
+            <ul class="catalog__list">
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/smartphone.jpg" alt="Смартфон Xiaomi 14, 256 ГБ" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Смартфон Xiaomi 14, 256 ГБ</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Смартфоны</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Xiaomi</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 5 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">59 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/headphones.jpg" alt="Наушники Sony WH-CH510" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Наушники Sony WH-CH510</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Наушники</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Sony</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 3 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">4 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/tablet.jpg" alt="Планшет Samsung Galaxy Tab S9" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Планшет Samsung Galaxy Tab S9</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Планшеты</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Samsung</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 4 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">74 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/laptop.jpg" alt="Ноутбук Huawei MateBook D 16" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Ноутбук Huawei MateBook D 16</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Ноутбуки</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Huawei</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 4 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">64 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/watch.jpg" alt="Смарт-часы Samsung Galaxy Watch6 Classic" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Смарт-часы Samsung Galaxy Watch6 Classic</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Часы</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Samsung</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 5 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">24 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/speaker.jpg" alt="Яндекс Станция Мини" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Яндекс Станция Мини</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Умные колонки</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Яндекс</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 5 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">6 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/camera.jpg" alt="Экшн-камера GoPro HERO9 Black" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Экшн-камера GoPro HERO9 Black</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Камеры</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">GoPro</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 2 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">29 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="product-card">
+                  <div class="product-card__picture">
+                    <img class="product-card__image" src="img/products/gamepad.jpg" alt="Геймпад Sony DualSense" width="800" height="600" loading="lazy">
+                  </div>
+                  <div class="product-card__body">
+                    <h2 class="product-card__name">Геймпад Sony DualSense</h2>
+                    <dl class="product-card__specs">
+                      <dt class="product-card__spec-name">Категория</dt>
+                      <dd class="product-card__spec-value">Аксессуары</dd>
+                      <dt class="product-card__spec-name">Бренд</dt>
+                      <dd class="product-card__spec-value">Sony</dd>
+                    </dl>
+                    <p class="rating"><span class="visually-hidden">Наличие: 1 из 5</span><svg class="rating__star rating__star_filled" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><svg class="rating__star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></p>
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">7 990 ₽</p>
+                      <a class="button button_view_outline button_width_full" href="#">Подробнее</a>
+                    </div>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__contacts">
+            <a class="logo footer__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+            <a class="footer__phone" href="tel:88009995599">8-800-999-55-99</a>
+            <a class="footer__mail" href="mailto:tech@zone.ru">tech@zone.ru</a>
+          </div>
+          <div class="footer__column">
+            <h2 class="footer__title">Информация</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#">Клиентам</a></li>
+              <li><a class="footer__link" href="#">Партнерам</a></li>
+              <li><a class="footer__link" href="#">О нас</a></li>
+              <li><a class="footer__link" href="#">Контакты</a></li>
+            </ul>
+          </div>
+          <nav class="footer__column" aria-label="Навигация по сайту">
+            <h2 class="footer__title">Навигация по сайту</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="index.html">Главная</a></li>
+              <li><a class="footer__link" href="register.html">Регистрация</a></li>
+              <li><a class="footer__link" href="login.html">Авторизация</a></li>
+              <li><a class="footer__link" href="profile.html">Личный кабинет</a></li>
+              <li><a class="footer__link" href="index.html#search">Поиск</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer__copy">© 2026 TechZone</p>
+      </div>
+    </footer>
+  </body>
+</html>

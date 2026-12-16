@@ -686,6 +686,24 @@ img {
   font-weight: 500;
 }
 
+/* наличие звёздочками (каталог) */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin: 0 0 16px;
+}
+
+.rating__star {
+  width: 16px;
+  height: 16px;
+  fill: var(--c-line);
+}
+
+.rating__star_filled {
+  fill: var(--c-accent);
+}
+
 /* партнёры */
 .partners__list {
   display: flex;
@@ -923,6 +941,96 @@ img {
   white-space: nowrap;
 }
 
+/* каталог */
+.catalog__layout {
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog__filter-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.catalog__filter-button {
+  align-self: flex-start;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.catalog__filter-icon {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+}
+
+.catalog__filter-toggle:focus-visible + .catalog__filter-button {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+}
+
+.catalog__filter-toggle:checked + .catalog__filter-button {
+  border-color: var(--c-accent);
+  background: var(--c-accent);
+  color: var(--c-on-accent);
+}
+
+.catalog__filter {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.catalog__filter-toggle:checked ~ .catalog__filter {
+  max-height: 640px;
+  margin-bottom: 16px;
+}
+
+.catalog__list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* фильтр по категориям */
+.filter {
+  padding: 22px 20px;
+  border-radius: 20px;
+  background: var(--c-surface);
+}
+
+.filter__group {
+  margin: 0 0 20px;
+  padding: 0;
+  border: none;
+}
+
+.filter__title {
+  margin-bottom: 12px;
+  padding: 0;
+  font-family: var(--font-head);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.filter__option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.filter__checkbox {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--c-accent);
+}
+
 /* ---------- планшет ---------- */
 @media (min-width: 768px) {
   .container {
@@ -1061,6 +1169,11 @@ img {
 
   .history {
     font-size: 16px;
+  }
+
+  .catalog__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
   }
 }
 
@@ -1232,6 +1345,30 @@ img {
   .profile__block_type_history {
     grid-column: 2;
     grid-row: 1 / span 2;
+  }
+
+  /* каталог: фильтр всегда открыт слева, кнопка не нужна */
+  .catalog__layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    align-items: start;
+    gap: 32px;
+  }
+
+  .catalog__filter-button {
+    display: none;
+  }
+
+  .catalog__filter {
+    position: sticky;
+    top: 108px;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .catalog__list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
   }
 }
 
