@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Регистрация | TechZone</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="page">
+    <!-- шапка -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo header__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+        <!-- бургер для телефона и планшета -->
+        <input class="header__toggle" type="checkbox" id="menu-toggle" aria-label="Меню">
+        <label class="header__burger" for="menu-toggle">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </label>
+        <nav class="header__nav nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html#search">Поиск</a></li>
+            <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог товаров</a></li>
+            <li class="nav__item nav__item_type_cabinet"><a class="button nav__button" href="profile.html">Личный кабинет</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page__main">
+      <section class="section">
+        <div class="container">
+          <!-- все поля обязательные -->
+          <form class="form form_size_wide" action="login.html" method="post">
+            <h1 class="form__title">Регистрация</h1>
+            <div class="form__grid">
+              <div class="form__field form__field_wide">
+                <label class="form__label" for="email">E-mail</label>
+                <input class="form__input" type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="surname">Фамилия</label>
+                <input class="form__input" type="text" id="surname" name="surname" autocomplete="family-name" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="name">Имя</label>
+                <input class="form__input" type="text" id="name" name="name" autocomplete="given-name" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="birthdate">Дата рождения</label>
+                <input class="form__input" type="date" id="birthdate" name="birthdate" autocomplete="bday" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="phone">Номер телефона</label>
+                <input class="form__input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="password">Пароль</label>
+                <input class="form__input" type="password" id="password" name="password" autocomplete="new-password" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="password-repeat">Повтор пароля</label>
+                <input class="form__input" type="password" id="password-repeat" name="password_repeat" autocomplete="new-password" required>
+              </div>
+            </div>
+            <label class="form__check">
+              <input class="form__check-input" type="checkbox" name="agreement" required>
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+            <div class="form__actions">
+              <button class="button" type="submit">Зарегистрироваться</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__contacts">
+            <a class="logo footer__logo" href="index.html"><img class="logo__image" src="img/logo.svg" alt="TechZone" width="185" height="40"></a>
+            <a class="footer__phone" href="tel:88009995599">8-800-999-55-99</a>
+            <a class="footer__mail" href="mailto:tech@zone.ru">tech@zone.ru</a>
+          </div>
+          <div class="footer__column">
+            <h2 class="footer__title">Информация</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#">Клиентам</a></li>
+              <li><a class="footer__link" href="#">Партнерам</a></li>
+              <li><a class="footer__link" href="#">О нас</a></li>
+              <li><a class="footer__link" href="#">Контакты</a></li>
+            </ul>
+          </div>
+          <nav class="footer__column" aria-label="Навигация по сайту">
+            <h2 class="footer__title">Навигация по сайту</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="index.html">Главная</a></li>
+              <li><a class="footer__link" href="register.html">Регистрация</a></li>
+              <li><a class="footer__link" href="login.html">Авторизация</a></li>
+              <li><a class="footer__link" href="profile.html">Личный кабинет</a></li>
+              <li><a class="footer__link" href="index.html#search">Поиск</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer__copy">© 2026 TechZone</p>
+      </div>
+    </footer>
+  </body>
+</html>

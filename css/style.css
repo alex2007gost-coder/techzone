@@ -763,6 +763,98 @@ img {
   font-size: 14px;
 }
 
+/* формы: вход, регистрация, админка */
+.form {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 28px 20px;
+  border-radius: 20px;
+  background: var(--c-surface);
+}
+
+.form_size_wide {
+  max-width: 720px;
+}
+
+.form__title {
+  margin: 0 0 24px;
+  font-family: var(--font-head);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.form__grid {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form__label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form__input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--c-line);
+  border-radius: 12px;
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-text);
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+.page_theme_light .form__input {
+  color-scheme: light;
+}
+
+.form__input:focus {
+  border-color: var(--c-accent);
+  outline: none;
+}
+
+.form__input_type_textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form__input_type_file {
+  padding: 11px 14px;
+}
+
+.form__check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form__check-input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--c-accent);
+}
+
+.form__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 /* ---------- планшет ---------- */
 @media (min-width: 768px) {
   .container {
@@ -854,6 +946,31 @@ img {
 
   .footer__contacts {
     grid-column: 1 / -1;
+  }
+
+  .form {
+    padding: 36px;
+  }
+
+  .form__title {
+    font-size: 28px;
+  }
+
+  .form__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form__field_wide {
+    grid-column: 1 / -1;
+  }
+
+  .form__actions {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .form__actions .button {
+    flex: 1;
   }
 }
 
